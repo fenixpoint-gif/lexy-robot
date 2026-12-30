@@ -28,4 +28,4 @@ Concept sheet tecnico per costruzione — Progetto open DIY, assistenza domestic
 ## Flusso di montaggio
 Stampa 3D parti → Assemblaggio meccanico → Elettronica + cablaggio → Test / calibrazione
 
-LEXY © 2024 — Progetto DIY ad uso personale.
+LEXY © 2026 — Progetto DIY ad uso personale.
